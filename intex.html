@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Loop block scope demo</title>
+  </head>
+  <body>
+    <h2>guyguithnvuishuygbrhdiuyhihtugtygrudi</h2>
+    <p id="result"></p>
+
+    <script>
+      // outer variable (undefined initially)
+      var i;
+      var text = "";
+
+      // block with its own 'i' (block-scoped)
+      {
+        let i = 0;
+        while (i < 10) {
+          text += "The values inside the block: " + i + "<br>";
+          i++;
+        }
+        document.getElementById("result").innerHTML = text;
+      }
+
+      // outer 'i' is still the var declared above (still undefined)
+      document.write("The value of i outside the block is: " + i);
+    </script>
+  </body>
+</html>
